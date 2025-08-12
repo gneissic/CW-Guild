@@ -15,5 +15,6 @@ MEOW.md
 # Dotenv file
 .env
 
+lib
 
 SupplyCollateralOnAave.sol

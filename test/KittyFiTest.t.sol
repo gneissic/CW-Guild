@@ -105,7 +105,6 @@ contract KittyFiTest is Test {
         kittyPool.meowintKittyCoin(amountToMint);
 
         vm.stopPrank();
-
         assertEq(kittyPool.getKittyCoinMeownted(user), amountToMint);
     }
 
